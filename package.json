@@ -1,0 +1,52 @@
+{
+  "name": "docswatch",
+  "version": "0.1.0",
+  "description": "Detect verifiable documentation drift in TypeScript repositories.",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build:skill": "node scripts/build-skill.mjs",
+    "check": "tsx packages/cli/src/cli.ts check .",
+    "test": "npm run build:skill && tsx --test packages/**/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "agent-skills",
+    "documentation",
+    "documentation-drift",
+    "markdown",
+    "typescript"
+  ],
+  "author": "Montasim",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/montasim/DocsWatch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/montasim/DocsWatch/issues"
+  },
+  "funding": "https://www.supportkori.com/montasim",
+  "dependencies": {
+    "fast-glob": "^3.3.3",
+    "github-slugger": "^2.0.0",
+    "mdast-util-to-string": "^4.0.0",
+    "parse5": "^8.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}

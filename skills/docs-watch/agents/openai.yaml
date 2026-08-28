@@ -1,0 +1,4 @@
+interface:
+  display_name: "DocsWatch"
+  short_description: "Detect verifiable documentation drift"
+  default_prompt: "Use $docs-watch to audit this TypeScript repository for verifiable documentation drift."
