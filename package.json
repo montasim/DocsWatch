@@ -1,6 +1,6 @@
 {
   "name": "docswatch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Detect verifiable documentation drift in TypeScript repositories.",
   "private": true,
   "type": "module",
@@ -10,7 +10,7 @@
   "scripts": {
     "build:skill": "node scripts/build-skill.mjs",
     "check": "tsx packages/cli/src/cli.ts check .",
-    "test": "npm run build:skill && tsx --test packages/**/*.test.ts",
+    "test": "npm run build:skill && tsx --test packages/*/test/*.test.ts",
     "typecheck": "tsc --noEmit"
   },
   "engines": {

@@ -1,12 +1,12 @@
 {
   "name": "@docswatch/cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "bin": {
     "docs-watch": "./src/cli.ts"
   },
   "dependencies": {
-    "@docswatch/core": "0.1.0"
+    "@docswatch/core": "0.1.1"
   }
 }

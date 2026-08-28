@@ -142,7 +142,7 @@ docs/decisions/                Architecture decisions
 
 ## Status and limitations
 
-DocsWatch 0.1.0 is a focused local checker for TypeScript repositories.
+DocsWatch 0.1.1 is a focused local checker for TypeScript repositories.
 
 - It checks configured Markdown, example env files, and package manifests; it does not judge prose quality or rewrite documentation automatically.
 - External links are not fetched or validated.
@@ -180,4 +180,3 @@ Built and maintained by [Montasim](https://github.com/montasim).
 ## License
 
 DocsWatch is available under the [MIT License](LICENSE).
-
